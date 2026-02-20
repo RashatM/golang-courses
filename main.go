@@ -20,6 +20,12 @@ import "fmt"
 // Output: message =
 
 func main() {
-	var counter int
-	fmt.Println("counter =", counter)
+	const usdToEUR float64 = 0.92
+	const usdToRUB float64 = 90.0
+
+	eurToRUB := usdToRUB / usdToEUR
+
+	fmt.Println("USD to EUR =", usdToEUR)
+	fmt.Println("USD to RUB =", usdToRUB)
+	fmt.Println("EUR to RUB =", eurToRUB)
 }
